@@ -2,14 +2,16 @@
 参考 https://blog.csdn.net/carrottwo/article/details/141072754
 
 # AI Agent
-## 几种类型
-### 经验
+注意：模型本身没有被训练。
+## Agent能力
+### 根据经验调整行为
 ### 使用工具
 ### 实现规划
 理论依据，tree_search , 俗语 脑补
 
 ## 参考论文
-
+* A Survey on LLM-based Autonomous Agents: https://github.com/Paitesanshi/LLM-Agent-Survey Code: https://github.com/RUC-GSAI/YuLan-Rec
+*  Large Language Model Agent: A Survey on Methodology, Applications and Challenges https://arxiv.org/pdf/2503.21460  [https://github.com/luo-junyu/Awesome-Agent-Papers获取。](https://github.com/luo-junyu/Awesome-Agent-Papers%E8%8E%B7%E5%8F%96%E3%80%82)
 
 ## 参考代码
 以下来自 https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php
