@@ -18,8 +18,10 @@
 * 论文：https://arxiv.org/pdf/2308.11432
 * 参考文献仓库：https://github.com/Paitesanshi/LLM-Agent-Survey 
 ### Large Language Model Agent: A Survey on Methodology, Applications and Challenges 
+* ![Comprehensive LLM Agent Research Collection](https://github.com/luo-junyu/Awesome-Agent-Papers/raw/main/figs/fig-overview-agent-survey.png)
 * 论文：https://arxiv.org/pdf/2503.21460 
 * 项目仓库： [https://github.com/luo-junyu/Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers)
+
 ### Advanced and challenges in foundation agents  
 * “本综述提供了一个全面的视角，将智能体置于一种模块化、类脑启发式的架构之中，融合了认知科学、神经科学与计算研究的核心原理。” 具体介绍可参考 https://mp.weixin.qq.com/s/WSqAmRV_Rla0Wv7JajysAg
 `第一部分，我们探讨智能体的模块化基础，系统性地将其认知、感知与执行模块映射到人脑的功能结构上，并详细解析诸如记忆、世界建模、奖励处理以及类情感系统等关键组成部分。`
