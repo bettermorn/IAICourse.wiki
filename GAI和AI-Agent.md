@@ -11,7 +11,7 @@
 
 ## 参考论文
 * A Survey on LLM-based Autonomous Agents: https://github.com/Paitesanshi/LLM-Agent-Survey Code: https://github.com/RUC-GSAI/YuLan-Rec
-*  Large Language Model Agent: A Survey on Methodology, Applications and Challenges https://arxiv.org/pdf/2503.21460  [https://github.com/luo-junyu/Awesome-Agent-Papers获取。](https://github.com/luo-junyu/Awesome-Agent-Papers%E8%8E%B7%E5%8F%96%E3%80%82)
+*  Large Language Model Agent: A Survey on Methodology, Applications and Challenges https://arxiv.org/pdf/2503.21460  [https://github.com/luo-junyu/Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers)
 
 ## 参考代码
 以下来自 https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php
