@@ -11,15 +11,17 @@
 理论依据，tree_search , 俗语 脑补
 
 ## 参考论文
+### User Behavior Simulation with Large Language Model based Agents
+* 论文：https://arxiv.org/pdf/2306.02552
+* 项目仓库: https://github.com/RUC-GSAI/YuLan-Rec
 ### A Survey on LLM-based Autonomous Agents: 
 * 论文：https://arxiv.org/pdf/2308.11432
 * 参考文献仓库：https://github.com/Paitesanshi/LLM-Agent-Survey 
-* Code: https://github.com/RUC-GSAI/YuLan-Rec
 ### Large Language Model Agent: A Survey on Methodology, Applications and Challenges 
 * 论文：https://arxiv.org/pdf/2503.21460 
 * 项目仓库： [https://github.com/luo-junyu/Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers)
 ### Advanced and challenges in foundation agents  
-* 具体介绍可参考 https://mp.weixin.qq.com/s/WSqAmRV_Rla0Wv7JajysAg
+* “本综述提供了一个全面的视角，将智能体置于一种模块化、类脑启发式的架构之中，融合了认知科学、神经科学与计算研究的核心原理。” 具体介绍可参考 https://mp.weixin.qq.com/s/WSqAmRV_Rla0Wv7JajysAg
 `第一部分，我们探讨智能体的模块化基础，系统性地将其认知、感知与执行模块映射到人脑的功能结构上，并详细解析诸如记忆、世界建模、奖励处理以及类情感系统等关键组成部分。`
 `第二部分，我们聚焦于智能体的自我增强与适应性进化机制，研究其如何通过自动优化范式实现能力的自主提升、对动态环境的适应与持续学习，涵盖新兴的AutoML技术与LLM驱动的优化策略。`
 `第三部分，我们考察协作式与进化式多智能体系统，探索由智能体间的交互、合作与社会结构所涌现出的集体智能，并指出其中与人类社会行为的诸多相似之处。`
