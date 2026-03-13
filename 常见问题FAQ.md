@@ -132,3 +132,5 @@ F_2=a_{20}+a_{21}D+a_{22}T_1+a_{23}T_2+a_{24}V+a_{25}P
 - 协方差矩阵
 - 合并协方差矩阵
 - 判别函数系数
+
+代码可查看 https://github.com/bettermorn/IAICourse/blob/main/Code/PQM/fisher.md
