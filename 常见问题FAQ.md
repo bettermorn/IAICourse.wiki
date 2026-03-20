@@ -7,7 +7,20 @@
 假设您正在训练一个模型，其性能取决于一组超参数。在神经网络的情况下，这些参数可以是例如学习率或训练迭代次数。给定超参数值的选择，您可以使用训练集来训练模型。但是，如何设置超参数的值？这就是验证集的用途。您可以使用它来评估模型在不同超参数值组合下的性能（例如，通过网格搜索过程）并保留最佳训练模型。但是，您选择的模型与其他不同的模型相比如何？您的神经网络是否比使用相同训练/测试数据组合训练的随机森林表现更好？您不能根据验证集进行比较，因为该验证集是模型拟合的一部分。你用它来选择超参数值！测试集允许您以无偏见的方式比较不同的模型，方法是将您的比较建立在未在训练/超参数选择过程的任何部分中使用的数据中。
 
 # 2. 问题Q2：Fisher算法是如何实现的？
+
+理论参考 
+
+* [Statistics & Discrete Methods of Data Sciences CS395T(51800), CSE392(63625), M393C(54377)
+MW 11:00a.m.-12:30p.m. GDC 5.304
+Lecture Notes: Geometry of Spectral Methods for Learning: Linear and Kernel Discriminant Analysis,
+bajaj@cs.utexas.edu](https://jlab.soe.ucsc.edu/nlp-wiki/lib/exe/fetch.php?media=papers:lecture-note-lda.pdf)
+* [Fisher’s Linear Discriminant: Intuitively Explained](https://towardsdatascience.com/fishers-linear-discriminant-intuitively-explained-52a1ba79e1bb/)
+
+
 例如：镀锡板生产数据包括钢板厚度D，淬水槽水温T1，镀锡板软熔线圈出25口侧温度T2，钢板速度V，循环泵水压等。令无淬水斑的生产工艺条件为"1"类样本，有淬水斑的为2"类样本，用Fisher法处理生产数据，得出两类样本模式识别分类投影图，如何得出F1和F2的表达式？
+
+应用参考
+W.Zyszkowsk.Study of the thermal explosion phenomenon,intern.J.Heat and mass transfer,19:849
 
 ## 简单理解F1和F2
 - 用历史“无淬水斑”数据训练出一个评分公式 \(F_1\)
